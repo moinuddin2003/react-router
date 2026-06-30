@@ -10,7 +10,7 @@ const Header = () => {
         textAlign: "center",
       }}
     >
-      <h1>My Multi-Page Web App</h1>
+      <h1>Multi-Page Web App For Learning React Router</h1>
     </header>
   );
 };
