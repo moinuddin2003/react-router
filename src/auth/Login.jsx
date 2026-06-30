@@ -1,16 +1,12 @@
 import React from "react";
-import { Link } from "react-router";
-import signup from "./Signup";
 
 const Login = () => {
   return (
     <div>
-      <h1>Login</h1>
-      <p>
-        Don't have an account!
-        <br />
-        <Link to="/signup">Click here to Register</Link>
-      </p>
+      <h2>Login Screen</h2>
+      <input type="email" placeholder="Email" /><br /><br />
+      <input type="password" placeholder="Password" /><br /><br />
+      <button>Log In</button>
     </div>
   );
 };

@@ -1,13 +1,18 @@
 import React from "react";
 import { Outlet } from "react-router";
+import Header from "../componenets/Header";
+import Navbar from "../componenets/Navbar";
+import Footer from "../componenets/Footer";
 
-const layout = () => {
+const Layout = () => {
   return (
-    <div>
-      <h1>Showing App Layout</h1>
+    <>
+      <Header />
+      <Navbar />
       <Outlet />
-    </div>
+      <Footer />
+    </>
   );
 };
 
-export default layout;
+export default Layout;
